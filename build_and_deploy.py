@@ -22,7 +22,7 @@ GH_BIN = r"C:\Users\fmlys\.gemini\antigravity\scratch\tools\gh\bin"
 OWNER = "fmlysato-sys"
 REPO_NAME = "taramanta2-gallery"
 LIVE_URL = f"https://{OWNER}.github.io/{REPO_NAME}/"
-BUILD_TAG = "BUILD_TARAMANTA2_GALLERY_V1"
+BUILD_TAG = "BUILD_TARAMANTA2_GALLERY_V2"
 
 SECTIONS = [
     {
@@ -291,7 +291,6 @@ def build_site() -> None:
 <!-- {BUILD_TAG} -->
 <nav class="top-links">
   <a href="https://fmlysato-sys.github.io/izakaya-art-layout-mock/window-manta/?v=5" target="_blank" rel="noopener">正面2窓 マンタ配置シミュレーター ↗</a>
-  <a href="https://fmlysato-sys.github.io/izakaya-art-layout-mock/ceiling/" target="_blank" rel="noopener">天井3パターン比較ページ ↗</a>
 </nav>
 
 <div class="wrap">
